@@ -1,1 +1,1 @@
-i'm not new to coding but i really only understand how to change the sprites lol
+i'm not new to coding but i really only understand how to change the sprites lol. when i was working for sfai, they used real photography of hand painted art to do beautiful invitations for institute's the fundraising galas. I feel like this community could 3d print and photograph their own ships in future builds! 
